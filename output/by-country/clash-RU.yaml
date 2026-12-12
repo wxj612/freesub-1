@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  server: 185.178.208.167
+  port: 443
+  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xinnusvpn.duckdns.org
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /session-ws
     headers:
-      Host: xinnusvpn.duckdns.org
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
